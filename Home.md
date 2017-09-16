@@ -5,9 +5,9 @@ Welcome! This is the wiki for the _**Gyre**_ -- a fullstack clone of the lyrics 
 
 [Gyre on Heroku]() (This link will be active once the app is live)
 
-[MVP List](mvp-list)
-[Schema](schema)
-[Routes](routes)
-[Sample State](sample-state)
-[Component Hierarchy](component-hierarchy)
-[Wireframes](wireframes)
++ [MVP List](mvp-list)
++ [Schema](schema)
++ [Routes](routes)
++ [Sample State](sample-state)
++ [Component Hierarchy](component-hierarchy)
++ [Wireframes](wireframes)
