@@ -48,7 +48,7 @@
 + `poem_id` references `poems`
 + `user_id` references `users`
 
-### 'votes'
+### `votes`
 | **Name**         | **Data type** | **Constraints**  |
 | -------------    |:-------------:| :-----:|
 | `id`             | integer       | not null, primary key |
