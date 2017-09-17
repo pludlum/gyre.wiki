@@ -52,13 +52,14 @@
             id: 1,
             body: "This poem is about tigers",
             start_idx: 0,
-            end_idx: 10,
+            end_idx: 10
          }
        },
        comments: {
          1: {
            id: 1,
-           annotation_id: 1
+           annotation_id: 1,
+           vote_score: 23,
            body: "I don't think it's that simple."
          }
        },
