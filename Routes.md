@@ -30,5 +30,8 @@
 + `PATCH /api/comments/:id`
 + `DELETE /api/comments/:id`
 
+#### `votes`
++ `POST /api/votes`
++ `DELETE /api/votes/:id`
 
 
