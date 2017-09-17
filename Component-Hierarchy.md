@@ -39,8 +39,9 @@
   * State: `annotations`
   * `VoteContainer` + `VoteButtons`
   * `CommentIndex`
-    * State 'comments'
+    * State `comments`
   * `CommentForm`
+    * State `errors`
 
 
 
