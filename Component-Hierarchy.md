@@ -3,8 +3,8 @@
 ### Functional Component Hierarchy
 
 * Root
- * App
- * NavBar
- * Mainpage
+*  * App
+* *  * NavBar
+* *  * Mainpage
 
 
