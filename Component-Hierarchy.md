@@ -28,5 +28,21 @@
 * `TopPoemsIndex`
   * State: `poems`
 
+## `Poem`
+* `PoemDetail`
+  * State: `poems`
+* `PoemText`
+  * State: `poems`, `annotations`
+
+## `Annotation`
+* `AnnotationDetail`
+  * State: `annotations`
+  * `VoteContainer` + `VoteButtons`
+  * `CommentIndex`
+    * State 'comments'
+  * `CommentForm`
+
+
+
 
 
