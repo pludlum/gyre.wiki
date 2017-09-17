@@ -18,7 +18,7 @@
 ## `Session`
 
 * SessionFormContainer + SessionForm
-  * Route: /login and /signup
+  * Routes: `/login` and `/signup`
   * State: `errors`
 
 
