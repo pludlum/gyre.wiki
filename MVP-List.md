@@ -41,3 +41,4 @@
  
 ##### 10 - Bonus: Tags
 + Each poem has relevant 'tags' associated with it - e.g. 'sonnet', 'inspirational', 'winter'
++ Users can search by tag
