@@ -8,8 +8,10 @@
 ##### 2 - Hosting on Heroku
 ##### 3 - Production Readme
 ##### 4 - Poems
-+ Author
-+ text
++ View and annotate (more below) poems
++ Adequate styling
++ Smooth, bug-free navigation
++ Adequate and appropriate seeds to demonstrate the feature
 
 ##### 5 - Annotations
 ##### 6 - Comments
