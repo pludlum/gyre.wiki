@@ -39,7 +39,8 @@
 | -------------    |:-------------:| :-----:|
 | `id`             | integer       | not null, primary key |
 | `body`           | text          | not null |
-| `endpoints`      | array         | not null |
+| `start_idx`      | integer         | not null |
+| `end_idx`      | integer         | not null |
 | `poem_id`        | integer       | not null, indexed, foreign key |
 | `user_id`        | integer       | not null, indexed, foreign key |
 | `created_at`     | datetime      | not null |
