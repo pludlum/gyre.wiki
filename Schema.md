@@ -38,10 +38,12 @@
 | -------------    |:-------------:| :-----:|
 | `id`             | integer       | not null, primary key |
 | `body`           | text          | not null |
+| `endpoints`      | array         | not null |
 | `poem_id`        | integer       | not null, indexed, foreign key |
 | `user_id`        | integer       | not null, indexed, foreign key |
 | `created_at`     | datetime      | not null |
 | `updated_at`     | datetime      | not null |
++ `endpoints` is an array of integers marking the start and end of an annotation on the `lines` of a `poem`
 + `poem_id` references `poems`
 + `user_id` references `users`
 
@@ -57,3 +59,15 @@
 + `user_id` references `users`
 + `annotation_id` references `annotations`
 + `index on [:annotation_id, :user_id], unique: true]
+
+### `comments`
+| **Name**         | **Data type** | **Constraints**  |
+| -------------    |:-------------:| :-----:|
+| `id`             | integer       | not null, primary key |
+| `body`           | text          | not null |
+| `annotation_id`  | integer       | not null, indexed, foreign key |
+| `user_id`        | integer       | not null, indexed, foreign key |
+| `created_at`     | datetime      | not null |
+| `updated_at`     | datetime      | not null |
++ `poem_id` references `poems`
++ `user_id` references `users`
