@@ -1,10 +1,10 @@
 ## Frontend Routes
-+ /login
-+ /signup
-+ /home - homepage
-+ /users/:userId - user profile
-+ /poet/:poetId - poet show page
-+ /poem/:poemId - poem show
++ `/login`
++ `/signup`
++ `/home` - homepage
++ `/users/:userId` - user profile
++ `/poet/:poetId` - poet show page
++ `/poem/:poemId` - poem show
 
 
 ## API Endpoints
