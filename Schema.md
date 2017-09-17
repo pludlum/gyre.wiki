@@ -1,7 +1,7 @@
 ## Database Schema
 
-####`users`
-| **name**          | **datatype**  | **constraints**  |
+#### `users`
+| **name**      | **datatype**  | **constraints**  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
