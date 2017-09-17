@@ -6,4 +6,4 @@
 
 ## Poet Page
 
-## Poem/Annotations/Comments Page
+## Poem (with annotation, comments) Page
