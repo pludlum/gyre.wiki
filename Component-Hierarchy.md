@@ -1,10 +1,10 @@
 # React Component Hierarchy
 
-### Functional Component Hierarchy
+## Functional Component Hierarchy
 
-* Root 
-  * App 
-    * NavBar
-    * Mainpage
+* `Root` 
+  * `App` 
+    * `NavBar`
+    * `Mainpage`
 
 
