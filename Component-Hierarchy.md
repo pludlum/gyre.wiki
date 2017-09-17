@@ -35,6 +35,7 @@
   * State: `poems`, `annotations`
 
 ## `Annotation`
+* `AnnotationForm`
 * `AnnotationDetail`
   * State: `annotations`
   * `VoteContainer` + `VoteButtons`
