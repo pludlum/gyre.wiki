@@ -1,6 +1,6 @@
 ## Database Schema
 
-#### `users`
+### `users`
 | **Name**         | **Data type** | **Constraints**  |
 | -------------    |:-------------:| :-----:|
 | `id`             | integer       | not null, primary key |
@@ -12,7 +12,7 @@
 | `updated_at`     | datetime      | not null |
 
 
-#### `Poets`
+### `poets`
 | **Name**         | **Data type** | **Constraints**  |
 | -------------    |:-------------:| :-----:|
 | `id`             | integer       | not null, primary key |
@@ -21,7 +21,7 @@
 | `created_at`     | datetime      | not null |
 | `updated_at`     | datetime      | not null |
 
-#### `poems`
+### `poems`
 | **Name**         | **Data type** | **Constraints**  |
 | -------------    |:-------------:| :-----:|
 | `id`             | integer       | not null, primary key |
@@ -32,3 +32,27 @@
 | `updated_at`     | datetime      | not null |
 + `author_id` references `poets`
 
+
+### `annotations`
+| **Name**         | **Data type** | **Constraints**  |
+| -------------    |:-------------:| :-----:|
+| `id`             | integer       | not null, primary key |
+| `name`           | string        | not null, indexed, unique |
+| `bio`            | text          | not null |
+| `author_id`      | integer       | not null, indexed, foreign key |
+| `created_at`     | datetime      | not null |
+| `updated_at`     | datetime      | not null |
++ `author_id` references `poets`
+
+### 'votes'
+| **Name**         | **Data type** | **Constraints**  |
+| -------------    |:-------------:| :-----:|
+| `id`             | integer       | not null, primary key |
+| `user_id`        | integer       | not null, indexed, foreign key |
+| `annotation_id`  | integer       | not null, indexed, foreign key |
+| `value`          | integer       | not null, indexed|
+| `created_at`     | datetime      | not null |
+| `updated_at`     | datetime      | not null |
++ `user_id` references `users`
++ `annotation_id` references `annotations`
++ `index on [:annotation_id, :user_id], unique: true]
