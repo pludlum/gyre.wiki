@@ -1,8 +1,8 @@
 ## Database Schema
 
 #### `users`
-| **name**      | **datatype**  | **constraints**  |
+| **Name**      | **Data type** | **Constraints**  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| `id`          | integer       | not null, primary key |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
