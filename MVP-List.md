@@ -1,7 +1,10 @@
 # MVP List
 
 ### MVPs:
-+ User Auth
+1 - User Auth
+   + User creation
+   + User sign in
+   + Demo sign in
 + Hosting on Heroku
 + Production Readme
 + Authors, Poems
