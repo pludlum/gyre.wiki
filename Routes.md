@@ -2,9 +2,10 @@
 + `/login`
 + `/signup`
 + `/home` - homepage
-+ `/users/:userId` - user profile
 + `/poet/:poetId` - poet show page
 + `/poem/:poemId` - poem show
++ `/users/:userId` - user profile (necessary? bonus?)
+
 
 
 ## API Endpoints
@@ -20,6 +21,14 @@
 #### `annotations`
 + `GET /api/annotations/:id`
 + `POST /api/annotations/:id`
++ `PATCH /api/annotations/:id`
++ `DELETE /api/annotations/:id`
+
+#### `comments`
++ `GET /api/comments/:id`
++ `POST /api/comments`
++ `PATCH /api/comments/:id`
++ `DELETE /api/comments/:id`
 
 
 
