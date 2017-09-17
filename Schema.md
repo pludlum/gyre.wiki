@@ -4,5 +4,5 @@
 | **Name**      | **Data type** | **Constraints**  |
 | ------------- |:-------------:| -----:|
 | `id`          | integer       | not null, primary key |
-| col 2 is      | centered      |   $12 |
+| `username`    | string      | not null, |
 | zebra stripes | are neat      |    $1 |
