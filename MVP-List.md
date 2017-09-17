@@ -42,3 +42,6 @@
 ##### 10 - Bonus: Tags
 + Each poem has relevant 'tags' associated with it - e.g. 'sonnet', 'inspirational', 'winter'
 + Users can search by tag
+
+##### 11 - Bonus: Quotes
++ Users can save snippets of poems and add them to a library of 'quotes' on their User show page.
