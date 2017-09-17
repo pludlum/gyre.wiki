@@ -25,11 +25,12 @@
 | **Name**         | **Data type** | **Constraints**  |
 | -------------    |:-------------:| :-----:|
 | `id`             | integer       | not null, primary key |
-| `name`           | string        | not null, indexed, unique |
-| `bio`            | text          | not null |
+| `title`          | string       | not null, indexed, unique |
+| `lines`          | array          | not null |
 | `author_id`      | integer       | not null, indexed, foreign key |
 | `created_at`     | datetime      | not null |
 | `updated_at`     | datetime      | not null |
++ `lines` is an array of strings - the 'body' of the poem
 + `author_id` references `poets`
 
 
