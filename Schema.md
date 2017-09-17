@@ -45,7 +45,7 @@
 | `user_id`        | integer       | not null, indexed, foreign key |
 | `created_at`     | datetime      | not null |
 | `updated_at`     | datetime      | not null |
-+ `endpoints` is an array of integers marking the start and end of an annotation on the `lines` of a `poem`
++ `start_idx` and `end_idx` are integers marking the start and end of an annotation on the `lines` of a `poem`
 + `poem_id` references `poems`
 + `user_id` references `users`
 
