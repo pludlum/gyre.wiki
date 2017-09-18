@@ -6,6 +6,6 @@
 ![](https://i.imgur.com/g4jrzVo.png)
 
 ## Poet Page
-
+![](https://i.imgur.com/U36G9ws.png)
 
 ## Poem (with annotation, comments) Page
