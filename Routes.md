@@ -20,7 +20,7 @@
 
 #### `annotations`
 + `GET /api/annotations/:id`
-+ `POST /api/annotations/:id`
++ `POST /api/annotations`
 + `PATCH /api/annotations/:id`
 + `DELETE /api/annotations/:id`
 
