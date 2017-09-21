@@ -16,8 +16,10 @@
 | **Name**         | **Data type** | **Constraints**  |
 | -------------    |:-------------:| :-----:|
 | `id`             | integer       | not null, primary key |
-| `title`          | string        | not null, indexed, unique |
-| `lines`          | array         | not null |
+| `fname`          | string        | not null |
+| `lname`          | string        | not null |
+| `img_url`        | string        | not null |
+| `banner`         | string        | not null |
 | `created_at`     | datetime      | not null |
 | `updated_at`     | datetime      | not null |
 
