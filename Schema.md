@@ -27,8 +27,11 @@
 | **Name**         | **Data type** | **Constraints**  |
 | -------------    |:-------------:| :-----:|
 | `id`             | integer       | not null, primary key |
-| `title`          | string       | not null, indexed, unique |
-| `lines`          | array          | not null |
+| `title`          | string        | not null, indexed, unique |
+| `body`           | text          | not null |
+| `lines`          | array         | not null |
+| `line_count`     | integer       | not null |
+| `author`         | string        | not null |
 | `author_id`      | integer       | not null, indexed, foreign key |
 | `created_at`     | datetime      | not null |
 | `updated_at`     | datetime      | not null |
