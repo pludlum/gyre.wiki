@@ -3,7 +3,7 @@ Welcome! This is the wiki for the _**Gyre**_ -- a fullstack clone of the lyrics 
 
 # Gyre Proposal
 
-[Gyre on Heroku](https://enigmatic-waters-52216.herokuapp.com/#/) (This link will be active once the app is live)
+[Gyre on Heroku](https://gyre.herokuapp.com/#/login)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
