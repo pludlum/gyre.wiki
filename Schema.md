@@ -44,10 +44,12 @@
 | -------------    |:-------------:| :-----:|
 | `id`             | integer       | not null, primary key |
 | `body`           | text          | not null |
-| `start_idx`      | integer         | not null |
-| `end_idx`      | integer         | not null |
+| `start_idx`      | integer       | not null |
+| `end_idx`        | integer       | not null |
 | `poem_id`        | integer       | not null, indexed, foreign key |
 | `user_id`        | integer       | not null, indexed, foreign key |
+| `source_text`    | text          | not null |
+| `rating`         | integer       | not null |
 | `created_at`     | datetime      | not null |
 | `updated_at`     | datetime      | not null |
 + `start_idx` and `end_idx` are integers marking the start and end of an annotation on the `lines` of a `poem`
